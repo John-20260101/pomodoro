@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="drag-region"></div>
+
+    <div class="timer-section">
+      <div class="progress-ring">
+        <svg viewBox="0 0 200 200">
+          <circle class="ring-bg" cx="100" cy="100" r="90" />
+          <circle class="ring-progress" cx="100" cy="100" r="90" id="progressRing" />
+        </svg>
+        <div class="timer-display">
+          <span class="time" id="timeDisplay">25:00</span>
+          <span class="label" id="modeLabel">专注</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn btn-primary" id="btnStart">开始</button>
+      <button class="btn btn-secondary" id="btnReset">重置</button>
+    </div>
+
+    <div class="session-info">
+      <span class="session-count">已完成: <strong id="sessionCount">0</strong> 个番茄</span>
+    </div>
+
+    <div class="presets">
+      <span class="preset-label">时长:</span>
+      <button class="preset active" data-work="25" data-break="5">25/5</button>
+      <button class="preset" data-work="45" data-break="10">45/10</button>
+      <button class="preset" data-work="50" data-break="10">50/10</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
